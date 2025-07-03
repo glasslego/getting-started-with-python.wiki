@@ -85,8 +85,8 @@ uv run python main.py
 ```
 
 ## 참고 자료
-[pyenv 공식 문서](https://github.com/pyenv/pyenv)
-[poetry 공식 문서](https://python-poetry.org/)
-[uv 공식 문서](https://docs.astral.sh/uv/)
+* [pyenv 공식 문서](https://github.com/pyenv/pyenv)
+* [poetry 공식 문서](https://python-poetry.org/)
+* [uv 공식 문서](https://docs.astral.sh/uv/)
 
 ### 최근엔 uv 를 많이 씀!
