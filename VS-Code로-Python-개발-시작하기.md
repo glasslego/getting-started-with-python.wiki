@@ -1,6 +1,3 @@
-# 🧰 VS Code로 Python 개발 환경 설정하기
-
-
 ## 1. VS Code 설치
 
 - 공식 다운로드: [https://code.visualstudio.com](https://code.visualstudio.com)
