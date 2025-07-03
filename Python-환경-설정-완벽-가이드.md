@@ -1,6 +1,4 @@
-# 🐍 Python 초보자를 위한 환경 설정 완벽 가이드
-
-> pyenv, poetry, uv를 이용한 Python 개발 환경 통합 세팅 튜토리얼  
+# pyenv, poetry, uv를 이용한 Python 개발 환경 통합 세팅 튜토리얼  
 
 ## 🤔 왜 환경 설정이 필요한가?
 
