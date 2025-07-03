@@ -1,38 +1,38 @@
-<html><head></head><body><h1>Python 환경 설정 완벽 가이드</h1>
-<blockquote>
-<p>Python 초보자를 위한 pyenv, poetry, uv 환경 설정 튜토리얼</p>
-</blockquote>
-<h2>📚 목차</h2>
-<ol>
-<li><a href="https://claude.ai/chat/251b4521-268a-4a38-aa28-9d21cc4eb17a#why-need">Python 환경 관리가 왜 필요한가?</a></li>
-<li><a href="https://claude.ai/chat/251b4521-268a-4a38-aa28-9d21cc4eb17a#pyenv">pyenv - Python 버전 관리</a></li>
-<li><a href="https://claude.ai/chat/251b4521-268a-4a38-aa28-9d21cc4eb17a#poetry">poetry - 패키지 및 의존성 관리</a></li>
-<li><a href="https://claude.ai/chat/251b4521-268a-4a38-aa28-9d21cc4eb17a#uv">uv - 올인원 솔루션</a></li>
-<li><a href="https://claude.ai/chat/251b4521-268a-4a38-aa28-9d21cc4eb17a#practical-example">실전 프로젝트 예제</a></li>
-</ol>
-<h2>🤔 Python 환경 관리가 왜 필요한가? {#why-need}</h2>
-<h3>문제상황</h3>
-<ul>
-<li>프로젝트 A는 Python 3.8, 프로젝트 B는 Python 3.11 필요</li>
-<li>패키지 버전 충돌 (numpy 1.20 vs numpy 1.24)</li>
-<li>시스템 Python 오염 방지</li>
-</ul>
-<h3>해결책</h3>
-<ul>
-<li><strong>pyenv</strong>: Python 버전 관리</li>
-<li><strong>poetry</strong>: 패키지 및 의존성 관리</li>
-<li><strong>uv</strong>: 위 두 기능을 모두 포함한 빠른 도구</li>
-</ul>
-<hr>
-<h2>🐍 pyenv - Python 버전 관리 {#pyenv}</h2>
-<h3>pyenv란?</h3>
-<ul>
-<li>여러 Python 버전을 설치하고 관리하는 도구</li>
-<li>프로젝트별로 다른 Python 버전 사용 가능</li>
-</ul>
-<h3>설치 방법</h3>
-<h4>macOS</h4>
-<pre><code class="language-bash"># Homebrew 설치
+<html><head></head><body><p>죄송합니다! 맞습니다. 아직 artifact 형태로 되어 있네요. 순수 마크다운 텍스트로 제공해드리겠습니다:</p>
+<pre><code class="language-markdown"># Python 환경 설정 완벽 가이드
+
+&gt; Python 초보자를 위한 pyenv, poetry, uv 환경 설정 튜토리얼
+
+## 📚 목차
+1. [Python 환경 관리가 왜 필요한가?](#why-need)
+2. [pyenv - Python 버전 관리](#pyenv)
+3. [poetry - 패키지 및 의존성 관리](#poetry)
+4. [uv - 올인원 솔루션](#uv)
+5. [실전 프로젝트 예제](#practical-example)
+
+## 🤔 Python 환경 관리가 왜 필요한가? {#why-need}
+
+### 문제상황
+- 프로젝트 A는 Python 3.8, 프로젝트 B는 Python 3.11 필요
+- 패키지 버전 충돌 (numpy 1.20 vs numpy 1.24)
+- 시스템 Python 오염 방지
+
+### 해결책
+- **pyenv**: Python 버전 관리
+- **poetry**: 패키지 및 의존성 관리
+- **uv**: 위 두 기능을 모두 포함한 빠른 도구
+
+---
+
+## 🐍 pyenv - Python 버전 관리 {#pyenv}
+
+### pyenv란?
+- 여러 Python 버전을 설치하고 관리하는 도구
+- 프로젝트별로 다른 Python 버전 사용 가능
+
+### 설치 방법 (macOS)
+```bash
+# Homebrew 설치
 brew install pyenv
 
 # 쉘 설정 (.bashrc 또는 .zshrc에 추가)
@@ -42,24 +42,6 @@ echo 'eval "$(pyenv init -)"' &gt;&gt; ~/.zshrc
 
 # 쉘 재시작
 source ~/.zshrc
-</code></pre>
-<h4>Linux/Ubuntu</h4>
-<pre><code class="language-bash"># 의존성 설치
-sudo apt update
-sudo apt install -y make build-essential libssl-dev zlib1g-dev \
-libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm \
-libncursesw5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev libffi-dev liblzma-dev
-
-# pyenv 설치
-curl https://pyenv.run | bash
-
-# 쉘 설정
-echo 'export PYENV_ROOT="$HOME/.pyenv"' &gt;&gt; ~/.bashrc
-echo 'command -v pyenv &gt;/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"' &gt;&gt; ~/.bashrc
-echo 'eval "$(pyenv init -)"' &gt;&gt; ~/.bashrc
-
-# 쉘 재시작
-source ~/.bashrc
 </code></pre>
 <h3>기본 사용법</h3>
 <pre><code class="language-bash"># 설치 가능한 Python 버전 확인
@@ -394,16 +376,23 @@ uv run python main.py
 <li><a href="https://docs.astral.sh/uv/">uv 공식 문서</a></li>
 </ul>
 <hr>
-<p><em>이 가이드가 도움이 되었다면 ⭐ 스타를 눌러주세요!</em></p></body></html># Python 환경 설정 완벽 가이드
+<p><em>이 가이드가 도움이 되었다면 ⭐ 스타를 눌러주세요!</em></p>
+<pre><code>
+이제 순수 마크다운 텍스트입니다! 그대로 복사해서 GitHub Wiki에 붙여넣으시면 됩니다. 🎉
+</code></pre>
+</body></html>죄송합니다! 맞습니다. 아직 artifact 형태로 되어 있네요. 순수 마크다운 텍스트로 제공해드리겠습니다:
+
+```markdown
+# Python 환경 설정 완벽 가이드
 
 > Python 초보자를 위한 pyenv, poetry, uv 환경 설정 튜토리얼
 
 ## 📚 목차
-1. [[Python 환경 관리가 왜 필요한가?](https://claude.ai/chat/251b4521-268a-4a38-aa28-9d21cc4eb17a#why-need)](#why-need)
-2. [[pyenv - Python 버전 관리](https://claude.ai/chat/251b4521-268a-4a38-aa28-9d21cc4eb17a#pyenv)](#pyenv)
-3. [[poetry - 패키지 및 의존성 관리](https://claude.ai/chat/251b4521-268a-4a38-aa28-9d21cc4eb17a#poetry)](#poetry)
-4. [[uv - 올인원 솔루션](https://claude.ai/chat/251b4521-268a-4a38-aa28-9d21cc4eb17a#uv)](#uv)
-5. [[실전 프로젝트 예제](https://claude.ai/chat/251b4521-268a-4a38-aa28-9d21cc4eb17a#practical-example)](#practical-example)
+1. [Python 환경 관리가 왜 필요한가?](#why-need)
+2. [pyenv - Python 버전 관리](#pyenv)
+3. [poetry - 패키지 및 의존성 관리](#poetry)
+4. [uv - 올인원 솔루션](#uv)
+5. [실전 프로젝트 예제](#practical-example)
 
 ## 🤔 Python 환경 관리가 왜 필요한가? {#why-need}
 
@@ -425,9 +414,7 @@ uv run python main.py
 - 여러 Python 버전을 설치하고 관리하는 도구
 - 프로젝트별로 다른 Python 버전 사용 가능
 
-### 설치 방법
-
-#### macOS
+### 설치 방법 (macOS)
 ```bash
 # Homebrew 설치
 brew install pyenv
@@ -439,26 +426,6 @@ echo 'eval "$(pyenv init -)"' >> ~/.zshrc
 
 # 쉘 재시작
 source ~/.zshrc
-```
-
-#### Linux/Ubuntu
-```bash
-# 의존성 설치
-sudo apt update
-sudo apt install -y make build-essential libssl-dev zlib1g-dev \
-libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm \
-libncursesw5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev libffi-dev liblzma-dev
-
-# pyenv 설치
-curl https://pyenv.run | bash
-
-# 쉘 설정
-echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
-echo 'command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
-echo 'eval "$(pyenv init -)"' >> ~/.bashrc
-
-# 쉘 재시작
-source ~/.bashrc
 ```
 
 ### 기본 사용법
@@ -827,7 +794,3 @@ uv run python main.py
 - [[pyenv 공식 문서](https://github.com/pyenv/pyenv)](https://github.com/pyenv/pyenv)
 - [[poetry 공식 문서](https://python-poetry.org/)](https://python-poetry.org/)
 - [[uv 공식 문서](https://docs.astral.sh/uv/)](https://docs.astral.sh/uv/)
-
----
-
-*이 가이드가 도움이 되었다면 ⭐ 스타를 눌러주세요!*
