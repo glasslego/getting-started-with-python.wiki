@@ -3,4 +3,5 @@ Welcome to the getting-started-with-python wiki!
 # 파이썬 시작하기
 
 ## 📚 가이드 목록
+- [[Python 환경 설정 완벽 가이드]]
 
