@@ -4,4 +4,5 @@ Welcome to the getting-started-with-python wiki!
 
 ## 📚 가이드 목록
 - [[Python 환경 설정 완벽 가이드]]
+- [[VS Code로 Python 개발 시작하기]]
 
