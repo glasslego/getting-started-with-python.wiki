@@ -45,4 +45,13 @@ gpg --armor --export YOUR_KEY_ID
 - SSH 키: 저장소 접근용 (필수)
 - GPG 키: 커밋 서명용 (권장)
 
-한 번 설정하면 계속 사용할 수 있고, 여러 기기에서 사용하려면 각 기기마다 키를 생성해서 GitHub에 추가로 등록하면 됩니다!
+## SSH 키를 등록했다면 SSH URL을 사용 
+```bash 
+# ssh 연결 테스트
+ssh -T git@github.com
+
+# Remote URL 확인
+git remote -v
+```
+- ❌ https://github.com/...
+- ✅ git@github.com:...
