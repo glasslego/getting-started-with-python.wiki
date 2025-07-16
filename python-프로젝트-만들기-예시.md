@@ -67,6 +67,9 @@ source .venv/bin/activate
 
 # deactivate
 deactivate
+
+# 프로젝트 초기화
+uv init
 ```
 
 ## Poetry와 UV 명령어 비교
