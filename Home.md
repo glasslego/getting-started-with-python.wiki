@@ -8,3 +8,5 @@ Welcome to the getting-started-with-python wiki!
 - [[VS Code로 Python 개발 시작하기]]
 - [[초보자 python 공부하기 좋은 사이트]]
 
+# 2. 파이썬 기본 문법
+
