@@ -62,6 +62,9 @@ uv venv --python 3.11
 
 # python3.11 -m venv .venv
 
-# 가상환경 활성화
+# 가상환경 activate
 source .venv/bin/activate
+
+# deactivate
+deactivate
 ```
