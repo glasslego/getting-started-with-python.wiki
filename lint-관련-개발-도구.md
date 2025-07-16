@@ -16,6 +16,7 @@
    * flake8의 설정을 .flake8 파일 대신 pyproject.toml에서 읽게 해주는 확장 프로그램
 
 ### ruff
+* https://github.com/astral-sh/ruff
 * **ruff = isort + black + flake8**
 ```bash
 uv add --dev ruff
