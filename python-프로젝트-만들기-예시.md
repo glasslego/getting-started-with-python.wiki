@@ -68,3 +68,20 @@ source .venv/bin/activate
 # deactivate
 deactivate
 ```
+
+## Poetry와 UV 명령어 비교
+
+Poetry | UV | 참고
+-- | -- | --
+poetry | uv |  
+poetry add | uv add |  
+poetry config virtualenvs.in-project true<br>poetry env use | uv venv | 현재 디렉토리 아래 .venv 디렉토리에 가상환경을 생성합니다.
+poetry env use [python executable path] | uv venv --python [python version] | 가상환경에서 사용할 python (버전)을 지정합니다.
+poetry init | uv init |  
+poetry install | uv sync --frozen | uv.lock을 업데이트하지 않고 설치할 경우 --frozen 옵션을 사용합니다.
+poetry remove | uv remove |  
+poetry run | uv run |  
+poetry show --tree | uv tree |  
+poetry update | uv sync |  
+
+</body></html>
