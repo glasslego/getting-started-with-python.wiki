@@ -6,7 +6,7 @@ Welcome to the getting-started-with-python wiki!
 - [[PEP8--코딩-가이드]]
 - [[VS Code로 Python 개발 시작하기]]
 - [[초보자 python 공부하기 좋은 사이트]]
-- [[python 프로젝트 만들기 예시]]
+- [[Python 프로젝트 만들기 예시]]
 - git 사용
   - [[Git-가이드]]
   - [[github-키-등록]]
