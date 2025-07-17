@@ -3,7 +3,7 @@
 PEP 8은 파이썬 코드를 작성할 때 따르는 **일관성 있는 규칙**
 -----
 
-### \#\#\# 1. 들여쓰기 (Indentation)
+### 1. 들여쓰기 (Indentation)
 
 가장 중요한 규칙입니다. 파이썬은 들여쓰기로 코드의 구조를 구분하기 때문이죠.
 
@@ -26,7 +26,7 @@ def my_function():
 
 -----
 
-### \#\#\# 2. 이름 규칙 (Naming Conventions)
+### 2. 이름 규칙 (Naming Conventions)
 
 변수, 함수, 클래스 등의 이름을 짓는 규칙입니다. 이름만 봐도 무엇을 하는지 짐작할 수 있게 해줍니다.
 
@@ -53,7 +53,7 @@ def calculateTotalPrice(): # 함수 이름이 PascalCase
 
 -----
 
-### \#\#\# 3. 코드 라인 길이
+### 3. 코드 라인 길이
 
 한 줄에 너무 많은 코드를 작성하면 가독성이 떨어집니다.
 
@@ -76,7 +76,7 @@ from my_package import my_function_one, my_function_two, my_function_three, my_f
 
 -----
 
-### \#\#\# 4. 공백 (Whitespace)
+### 4. 공백 (Whitespace)
 
 코드의 가독성을 높이는 데 생각보다 큰 역할을 합니다.
 
@@ -124,7 +124,7 @@ def another_function():
 
 -----
 
-### \#\#\# 5. 주석 (Comments)
+### 5. 주석 (Comments)
 
 주석은 코드가 '무엇'을 하는지가 아니라 '왜' 그렇게 하는지를 설명하는 데 사용합니다.
 
