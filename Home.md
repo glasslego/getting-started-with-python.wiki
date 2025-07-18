@@ -27,5 +27,6 @@ Welcome to the getting-started-with-python wiki!
 
 ---
 # 4. 실습 예시
+- 실습 과제 날씨 API와 같은 외부 API를 호출하여 결과 출력 API 응답을 Python으로 파싱하고 필요한 데이터 추출
 
 
