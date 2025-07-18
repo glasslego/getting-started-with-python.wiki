@@ -47,6 +47,9 @@ curl -sSL https://install.python-poetry.org | python3 -
 curl -ksSL https://install.python-poetry.org | python3 -
 # sudo /Applications/Python\ 3*/Install\ Certificates.command
 # export SSL_CERT_FILE=$(python3 -m certifi)
+
+# echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc
+# source ~/.zshrc
 poetry config virtualenvs.in-project true
 
 # 사용 예시
