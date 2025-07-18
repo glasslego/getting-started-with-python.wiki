@@ -46,6 +46,7 @@ pyenv local 3.9.18
 curl -sSL https://install.python-poetry.org | python3 -
 curl -ksSL https://install.python-poetry.org | python3 -
 # sudo /Applications/Python\ 3*/Install\ Certificates.command
+# export SSL_CERT_FILE=$(python3 -m certifi)
 poetry config virtualenvs.in-project true
 
 # 사용 예시
