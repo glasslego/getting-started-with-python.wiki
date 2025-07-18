@@ -1,5 +1,3 @@
-# Python 기본 문법 완전 정리
-
 ## 1. 변수와 자료형# Python 기본 문법 완전 정리
 
 ## 1. 변수와 자료형
@@ -8546,7 +8544,4 @@ print("\n🚀 이제 Python으로 다양한 프로젝트를 시작해보세요!"
 
 - **공식 문서**: [[Python.org](https://docs.python.org/)](https://docs.python.org/)
 - **온라인 실습**: [[Codecademy](https://www.codecademy.com/)](https://www.codecademy.com/), [[LeetCode](https://leetcode.com/)](https://leetcode.com/)
-- **프로젝트 아이디어**: 웹 크롤링, 데이터 분석, 웹 개발, 자동화 스크립트
-
-각 예제 코드를 직접 실행해보고, 자신만의 프로젝트에 적용해보시기 바랍니다. 실제 코딩 경험이 가장 중요한 학습 방법입니다!
 ```
