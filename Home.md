@@ -25,4 +25,7 @@ Welcome to the getting-started-with-python wiki!
 - [[Python으로 JSON 다루기]]
 - [[Web API 기초 가이드]]
 
+---
+# 4. 실습 예시
+
 
