@@ -12,4 +12,8 @@ Welcome to the getting-started-with-python wiki!
   - [[github-키-등록]]
 
 # 2. 파이썬 기본 문법
+- [[Python 기초 문법 (1‐3장): 변수, 조건문, 함수]]
+- [[Python 객체지향과 모듈 구조 (4‐5장): 클래스와 패키지]]
+- [[Python 실무 활용 (6‐7장): 파일 처리와 표준 라이브러리]]
+- [[Python 고급 주제 (8‐9장): 예외처리와 테스트]]
 
