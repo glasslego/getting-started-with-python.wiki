@@ -10,6 +10,7 @@ Welcome to the getting-started-with-python wiki!
 - git 사용
   - [[Git-가이드]]
   - [[github-키-등록]]
+- [[ pre‐commit ]]
 
 ---
 
