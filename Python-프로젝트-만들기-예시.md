@@ -60,6 +60,7 @@ uv venv --python 3.11
 #Creating virtual environment at: .venv
 #Activate with: source .venv/bin/activate
 
+# -m은 특정 모듈(module)을 스크립트처럼 실행하라는 의미
 # python3.11 -m venv .venv
 
 # 가상환경 activate
