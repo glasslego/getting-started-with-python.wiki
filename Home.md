@@ -11,8 +11,8 @@ Welcome to the getting-started-with-python wiki!
   - [[Git-가이드]]
   - [[github-키-등록]]
 - pre-commit
- - [[ pre‐commit ]]    
- - [[ Pre‐commit-사용법-가이드-(UV-기준) ]]
+  - [[ pre‐commit ]]    
+  - [[ Pre‐commit-사용법-가이드-(UV-기준) ]]
 
 ---
 
