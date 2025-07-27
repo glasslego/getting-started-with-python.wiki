@@ -456,6 +456,14 @@ print(evens)  # [0, 2, 4, 6, 8]
 matrix = [[i*j for j in range(3)] for i in range(3)]
 print(matrix)  # [[0, 0, 0], [0, 1, 2], [0, 2, 4]]
 
+# for문 2개로 동일하게 작성
+matrix = []
+for i in range(3):      # 외부 for문 (행)
+    row = []            # 각 행을 위한 빈 리스트
+    for j in range(3):  # 내부 for문 (열)
+        row.append(i*j) # i*j 값을 행에 추가
+    matrix.append(row)  # 완성된 행을 matrix에 추가
+
 # 딕셔너리 컴프리헨션
 word_lengths = {word: len(word) for word in ["apple", "banana", "orange"]}
 print(word_lengths)  # {'apple': 5, 'banana': 6, 'orange': 6}
