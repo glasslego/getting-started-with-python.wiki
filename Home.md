@@ -10,9 +10,13 @@ Welcome to the getting-started-with-python wiki!
 - git 사용
   - [[Git-가이드]]
   - [[github-키-등록]]
-- pre-commit
+- lint 관련 
+  - [[ lint-관련-개발-도구 ]]
   - [[ pre‐commit ]]    
   - [[ Pre‐commit-사용법-가이드-(UV-기준) ]]
+- 그 외 
+  - [[ 초보자를-위한-Markdown-완전-가이드 ]]
+  - [[ 초보자를-위한-YAML-완전-가이드 ]]
 
 ---
 
