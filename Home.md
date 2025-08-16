@@ -19,7 +19,7 @@ Welcome to the getting-started-with-python wiki!
   - [[ 초보자를-위한-YAML-완전-가이드 ]]
   - [[ 파이썬-문자열-인코딩-완전-가이드 ]]
   - [[ HTTP-vs-HTTPS ]]
-  - [[ cURL이란%3F ]]
+  - [[ https://github.com/glasslego/getting-started-with-python/wiki/cURL%EC%9D%B4%EB%9E%80%3F ]]
 
 ---
 
