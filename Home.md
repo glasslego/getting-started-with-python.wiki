@@ -29,6 +29,7 @@ Welcome to the getting-started-with-python wiki!
 - [[Python 실무 활용 (6‐7장): 파일 처리와 표준 라이브러리]]
 - [[Python 고급 주제 (8‐9장): 예외처리와 테스트]]
 - [[ Class Method vs Static Method ]]
+- [[ Dataclass의-핵심-개념 ]]
 
 ---
 
