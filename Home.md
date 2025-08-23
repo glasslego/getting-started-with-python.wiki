@@ -30,6 +30,9 @@ Welcome to the getting-started-with-python wiki!
 - [[Python 고급 주제 (8‐9장): 예외처리와 테스트]]
 - [[ Class Method vs Static Method ]]
 - [[ Dataclass의-핵심-개념 ]]
+- [[ Python-고급-자료구조 ]]
+- [[ Python-비동기-프로그래밍 ]]
+- [[ Python-iterator-와-generator ]]
 
 ---
 
