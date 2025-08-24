@@ -31,7 +31,8 @@ Welcome to the getting-started-with-python wiki!
 - [[ Class Method vs Static Method ]]
 - [[ Dataclass의-핵심-개념 ]]
 - [[ Python-고급-자료구조 ]]
-- [[ Python-비동기-프로그래밍 ]]
+- [[ 비동기-프로그래밍(1) ]]
+- [[ 비동기-프로그래밍(2) ]]
 - [[ Python-iterator-와-generator ]]
 
 ---
